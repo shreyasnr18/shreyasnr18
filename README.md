@@ -32,7 +32,6 @@ Robotics Engineering undergraduate transitioning into **AWS Cloud Development**,
 | **[Payment Helper](https://github.com/shreyasnr18/Payment-Helper)** | `AWS Lambda` · `S3` · `SNS` · `Python` · `Razorpay API` · `Gemini Vision` · `Chrome MV3` | Serverless stuck-payment reconciliation with live Razorpay Test Mode sync, SHA-256 hash-chained ledger, RBI T+5 bank escalation, hands-free Gemini Vision scanning (0-byte wipe), voice-locked commands, calibrated GBDT (**AUC 0.82, ECE 0.047**), and MV3 ERP overlay. |
 | **[SABRE](https://github.com/shreyasnr18/SABRE)** | `Python` · `YOLOv11 (OpenVINO INT8)` · `OpenCV` · `PyQt6` · `SUMO (TraCI)` | Offline CPU-only traffic vision & fluid-dynamics platform (**93.8% mAP@0.50**, **12.4 ms / 80.6 FPS** on i5 CPU) solving LWR shockwaves (`w = -18.5 km/h`) with **34.2%–62.8% delay reduction** in SUMO; 184 MB standalone `.exe`. |
 | **[Vehicle Detection & Tracking](https://github.com/shreyasnr18/Vehicle-detection-tracking-and-behavior-analysis-using-YOLOv5-DEEP-SORT-Algorithm)** | `Python` · `YOLOv5` · `DeepSORT` · `OpenCV` | Kalman Filter + Hungarian algorithm tracking with real speed/behavior classification — **97% accuracy**, **8–30 FPS** across CPU/GPU. |
-| **[JARVIS Spatial CAD Controller](https://github.com/shreyasnr18/spatial_cad_controller)** | `Python` · `OpenCV` · `MediaPipe` · `PyTorch (MiDaS)` · `Groq / Gemini` | Gesture-controlled 3D CAD system with bimanual hand tracking, multimodal hardware-to-3D reconstruction, and 478-landmark 3D facial digital twin. |
 
 ---
 
